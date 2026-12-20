@@ -1,0 +1,298 @@
+.history-detail-page {
+    width: 100%;
+}
+
+.history-detail-embedded {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #29463b;
+}
+
+.embedded-history-header h2 {
+    margin: 0;
+    color: #edf5f1;
+    font-size: 22px;
+}
+
+.history-detail-header {
+    gap: 18px;
+}
+
+.history-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.history-filter-label {
+    display: grid;
+    gap: 6px;
+    color: #9eb2a9;
+    font-size: 12px;
+}
+
+.history-filter-label select {
+    min-width: 190px;
+    padding: 10px 12px;
+    border: 1px solid #29463b;
+    border-radius: 9px;
+    background: #10201a;
+    color: #e0eae5;
+    font: inherit;
+}
+
+.snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.snapshot-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #1d342c;
+    border-radius: 14px;
+    background: #13221e;
+}
+
+.snapshot-image-link {
+    display: block;
+    background: #0a1713;
+}
+
+.snapshot-image,
+.snapshot-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+}
+
+.snapshot-image {
+    display: block;
+    object-fit: cover;
+}
+
+.snapshot-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #87a399;
+}
+
+.snapshot-card-body {
+    display: grid;
+    gap: 10px;
+    padding: 15px;
+}
+
+.snapshot-meta-line {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b7c9c1;
+    font-size: 13px;
+}
+
+.snapshot-meta-line svg {
+    flex: 0 0 auto;
+    color: #48c39d;
+}
+
+.snapshot-card-footer {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 26px;
+    margin-top: 2px;
+}
+
+.snapshot-status {
+    color: #91a99e;
+    font-size: 12px;
+    text-transform: capitalize;
+}
+
+.snapshot-card-footer > a {
+    display: inline-flex;
+    margin-left: auto;
+    color: #62d2af;
+}
+
+.history-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+    color: #a9bbb3;
+    font-size: 13px;
+}
+
+.history-pagination > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.history-pagination button {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 11px;
+    border: 1px solid #29463b;
+    border-radius: 8px;
+    background: #10201a;
+    color: #dbe7e1;
+    cursor: pointer;
+}
+
+.history-pagination button:hover:not(:disabled) {
+    border-color: #49bd9a;
+    background: #15362b;
+}
+
+.history-pagination button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.location-history-summary {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 4px 0 16px;
+    padding: 15px 17px;
+    border: 1px solid #1d342c;
+    border-radius: 13px;
+    background: #13221e;
+}
+
+.location-summary-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #174b3d;
+    color: #69d7b5;
+}
+
+.location-history-summary > div:nth-child(2) {
+    display: grid;
+    gap: 4px;
+}
+
+.location-history-summary strong {
+    color: #e1ece6;
+    font-size: 14px;
+}
+
+.location-history-summary span {
+    color: #91a99e;
+    font-size: 12px;
+}
+
+.location-latest-time {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-left: auto;
+}
+
+.history-table-wrap {
+    overflow: auto;
+    border: 1px solid #1d342c;
+    border-radius: 13px;
+    background: #13221e;
+}
+
+.location-history-table {
+    width: 100%;
+    min-width: 780px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.location-history-table th,
+.location-history-table td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #20372f;
+    white-space: nowrap;
+}
+
+.location-history-table th {
+    color: #9db3a9;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.location-history-table td {
+    color: #d0ddd7;
+    font-size: 13px;
+}
+
+.location-history-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.location-history-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.location-history-table td a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #69d7b5;
+    text-decoration: none;
+}
+
+.location-history-table td a:hover {
+    text-decoration: underline;
+}
+
+.snapshot-admin-actions { display: grid; gap: 8px; margin-top: 12px; padding-top: 11px; border-top: 1px solid #294139; }
+.snapshot-admin-actions > button, .snapshot-edit-form button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 34px; padding: 7px 9px; border: 1px solid #315447; border-radius: 8px; color: #c7f4e4; background: #10251c; cursor: pointer; font: inherit; font-size: 11px; font-weight: 600; }
+.snapshot-admin-actions > button.snapshot-delete-button, .snapshot-edit-form button.snapshot-delete-button { color: #ffaaa5; border-color: #75423d; background: rgba(132, 48, 43, .13); }
+.snapshot-admin-actions button:disabled { opacity: .55; cursor: not-allowed; }
+.snapshot-edit-form { display: grid; gap: 10px; }
+.snapshot-edit-form label { display: grid; gap: 5px; color: #91a99e; font-size: 10px; }
+.snapshot-edit-form input, .snapshot-edit-form select { width: 100%; box-sizing: border-box; min-height: 36px; padding: 7px 9px; border: 1px solid #304940; border-radius: 8px; outline: none; color: #e4f0ea; background: #0b1813; font: inherit; font-size: 11px; }
+.snapshot-edit-form > div { display: flex; flex-wrap: wrap; gap: 8px; }
+
+@media (max-width: 1050px) {
+    .snapshot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .history-detail-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .history-filters,
+    .history-filter-label,
+    .history-filter-label select {
+        width: 100%;
+    }
+
+    .snapshot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .location-history-summary {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .location-latest-time {
+        width: 100%;
+        margin-left: 53px;
+    }
+}

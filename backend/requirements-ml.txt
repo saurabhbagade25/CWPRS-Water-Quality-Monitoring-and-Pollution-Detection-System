@@ -1,0 +1,3 @@
+-r requirements.txt
+# Random Forest training, evaluation, and inference dependency.
+scikit-learn>=1.5,<2

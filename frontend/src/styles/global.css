@@ -1,0 +1,72 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #07110e;
+    color: #ffffff;
+}
+
+button {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   SHARED MESSAGES
+========================= */
+
+.form-error {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+
+    border-radius: 9px;
+
+    background: #3a1a1a;
+    color: #ffb4b4;
+
+    font-size: 13px;
+}
+
+.page-message {
+    padding: 16px 4px;
+    color: #8fa8a0;
+    font-size: 14px;
+}
+
+.page-message.error {
+    color: #ffb4b4;
+}
+
+.demo-notice {
+    margin: 0 0 18px;
+    padding: 12px 14px;
+    border: 1px solid #80622b;
+    border-radius: 9px;
+    background: #241d12;
+    color: #f1d18a;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

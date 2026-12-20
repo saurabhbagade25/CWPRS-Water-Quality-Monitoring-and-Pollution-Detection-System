@@ -1,0 +1,187 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    min-height: 78px;
+
+    padding: 16px 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom: 1px solid #1d342c;
+
+    background: #0b1814;
+}
+
+.navbar h2 {
+    margin: 0 0 4px;
+
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.navbar p {
+    margin: 0;
+
+    color: #819990;
+    font-size: 12px;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.system-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #80d6ba;
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+    background: #35c795;
+}
+
+.navbar-user {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 4px 7px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: inherit;
+    line-height: 1;
+}
+
+.navbar-user:hover,
+.navbar-user[aria-expanded="true"] {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.navbar-login {
+    padding: 9px 13px;
+    border: 1px solid #28604e;
+    background: rgba(28, 135, 101, 0.14);
+    color: #8be2c1;
+    text-decoration: none;
+}
+
+.navbar-login:hover {
+    border-color: #3caf86;
+    background: rgba(28, 135, 101, 0.24);
+    color: #c0f5df;
+}
+
+.navbar-user:focus-visible,
+.account-menu-item:focus-visible {
+    outline: 2px solid #46c6a0;
+    outline-offset: 2px;
+}
+
+.navbar-account {
+    position: relative;
+}
+
+.account-menu {
+    position: absolute;
+    z-index: 30;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 190px;
+    padding: 7px;
+    border: 1px solid #25443a;
+    border-radius: 12px;
+    background: #10201a;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+
+.account-menu-item {
+    width: 100%;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 10px 11px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #d4e3dd;
+    font: inherit;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.account-menu-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+.account-menu-logout {
+    color: #ffb4b4;
+}
+
+.account-menu-logout:hover {
+    color: #ffd4d4;
+}
+
+.user-avatar {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #167d64;
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================
+   MOBILE NAVBAR
+========================= */
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 14px 18px;
+    }
+
+    .navbar p {
+        display: none;
+    }
+
+    .system-status {
+        display: none;
+    }
+
+    .navbar-user-name {
+        display: none;
+    }
+
+    .navbar-login .navbar-user-name {
+        display: inline;
+    }
+}

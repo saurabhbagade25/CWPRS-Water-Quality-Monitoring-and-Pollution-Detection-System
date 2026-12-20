@@ -1,0 +1,288 @@
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: clamp(16px, 2.2vw, 32px);
+    box-sizing: border-box;
+    container: dashboard / inline-size;
+}
+
+/* ---------- Page Header ---------- */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.page-header h1 {
+    margin: 0 0 6px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.page-header p {
+    margin: 0;
+    color: #8fa8a0;
+    font-size: 15px;
+}
+
+.connection-status {
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #123d31;
+    color: #55d6a7;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* ---------- Overall Quality ---------- */
+
+.water-quality {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: clamp(20px, 2.2vw, 28px) clamp(20px, 2.5vw, 32px);
+    margin-bottom: 24px;
+
+    border: 1px solid #214137;
+    border-radius: 18px;
+
+    background: linear-gradient(115deg, #087b68 0%, #109879 72%, #11775f 100%);
+}
+
+.water-quality p {
+    margin: 0 0 8px;
+    color: #c5eee1;
+    font-size: 15px;
+}
+
+.water-quality h1 {
+    margin: 0 0 6px;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.water-quality h2 {
+    margin: 0 0 7px;
+    font-size: clamp(25px, 3vw, 36px);
+    line-height: 1.12;
+    overflow-wrap: anywhere;
+}
+
+.water-quality span {
+    color: #c5eee1;
+    font-size: 14px;
+}
+
+.water-quality-copy {
+    min-width: 0;
+}
+
+.quality-score {
+    width: min(220px, 36%);
+    flex: 0 0 min(220px, 36%);
+    display: grid;
+    gap: 10px;
+    min-width: 105px;
+}
+
+.quality-score-label {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    color: #ddfff3;
+}
+
+.quality-score-label strong {
+    font-size: 25px;
+    line-height: 1;
+}
+
+.quality-score-label span {
+    color: #c5eee1;
+    font-size: 12px;
+}
+
+.quality-score-track {
+    height: 8px;
+    border-radius: 99px;
+    overflow: hidden;
+    background: rgb(0 42 32 / 38%);
+}
+
+.quality-score-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: #a4f2d9;
+    flex-shrink: 0;
+}
+
+/* ---------- Sensor Grid ---------- */
+
+.sensor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+    gap: 18px;
+}
+
+/* ---------- Sensor Card ---------- */
+
+.sensor-card {
+    min-width: 0;
+    padding: 22px;
+
+    border: 1px solid #263d36;
+    border-radius: 16px;
+
+    background: #13221e;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.sensor-card:hover {
+    transform: translateY(-2px);
+    border-color: #367565;
+}
+
+.sensor-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 18px;
+
+    color: #9bb2aa;
+    font-size: 14px;
+}
+
+.sensor-value {
+    color: #f0f7f4;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.sensor-value span {
+    margin-left: 5px;
+    color: #9bb2aa;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+/* ---------- Status ---------- */
+
+.status {
+    padding: 5px 10px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status.normal {
+    background: #d9f1df;
+    color: #18733c;
+}
+
+.status.watch {
+    background: #f8e6c3;
+    color: #9a5c00;
+}
+
+.status.alert {
+    background: #f4cccc;
+    color: #a52222;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+    .sensor-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .dashboard {
+        padding: 24px;
+    }
+
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .water-quality {
+        padding: 24px;
+    }
+
+    .sensor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .dashboard {
+        padding: 16px;
+    }
+
+    .page-header h1 {
+        font-size: 24px;
+    }
+
+    .sensor-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sensor-card {
+        padding: 18px;
+    }
+}
+
+/* The app can be embedded in a narrow browser pane on a wide display, so use
+   the dashboard's available width instead of relying only on viewport media queries. */
+@container dashboard (max-width: 620px) {
+    .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .water-quality {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .quality-score {
+        width: 100%;
+        flex-basis: auto;
+    }
+
+    .sensor-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+    }
+}
+
+@container dashboard (max-width: 400px) {
+    .sensor-grid {
+        grid-template-columns: 1fr;
+    }
+}
