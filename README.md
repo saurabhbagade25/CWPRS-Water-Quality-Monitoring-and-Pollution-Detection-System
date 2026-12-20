@@ -1,5 +1,7 @@
 # CWPRS Integrated Water Quality & Pollution Detection
 
+This project is a full-stack water quality monitoring and pollution detection system that combines AI/ML models with backend services, REST APIs, database management, real-time data processing, predictions, and interactive dashboards.
+
 Full-stack source package with the existing React/Vite dashboard and an expanded FastAPI backend. The backend preserves the current dashboard APIs and adds device ingestion, normalized sensor and GPS history, image storage/analysis, waste events, model-provider seams, and WebSocket updates.
 
 ## Project contents
