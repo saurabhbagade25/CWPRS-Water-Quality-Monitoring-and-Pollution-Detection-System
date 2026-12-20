@@ -1,15 +1,12 @@
--- =====================================================================
+-- 
 -- Integrated Water Quality and Pollution Detection System (CWPRS)
 -- MySQL 8.x Production Schema
--- =====================================================================
 
 CREATE DATABASE IF NOT EXISTS water_quality_db
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE water_quality_db;
 
--- ---------------------------------------------------------------------
--- 1. USERS & OPERATORS
--- ---------------------------------------------------------------------
+--1. USERS & OPERATORS
 CREATE TABLE users (
   id            INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   name          VARCHAR(100)  NOT NULL,
